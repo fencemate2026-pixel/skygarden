@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "1.0.0",
+  "site": {
+    "id": "bench",
+    "name": "Bench",
+    "timezone": "Australia/Melbourne"
+  },
+  "device": {
+    "id": "mkd-unit-0207",
+    "location": "Bench"
+  },
+  "gpio": {
+    "chip": 0,
+    "pull": "UP",
+    "pollMs": 10,
+    "inputs": [
+      {
+        "name": "tailgating_1",
+        "bcm": 5,
+        "activeLevel": "LOW",
+        "debounceMs": 30,
+        "event": "TAILGATE",
+        "mode": "LEVEL"
+      },
+      {
+        "name": "sensor_error",
+        "bcm": 13,
+        "activeLevel": "LOW",
+        "debounceMs": 200,
+        "event": "SENSOR_ERROR",
+        "mode": "LEVEL"
+      }
+    ]
+  },
+  "uplink": {
+    "batchMax": 50
+  },
+  "heartbeatSeconds": 60
+}
